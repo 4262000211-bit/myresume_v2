@@ -1,0 +1,377 @@
+/* =====================================
+   🌷 NABILAH ATHIRAH - CUTE WEBSITE
+   CUTE PASTEL AESTHETIC THEME
+===================================== */
+
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    background: #fff5fa;
+    color: #705c70;
+    line-height: 1.7;
+}
+
+
+/* HEADER */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #ffcce2,
+        #e7d5ff,
+        #fbd7e9
+    );
+
+    padding: 65px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.welcome {
+    color: #a76e9b;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: #865b91;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #986c9c;
+    font-size: 18px;
+}
+
+.student-name {
+    margin-top: 12px;
+    color: #a76e9b;
+    font-size: 14px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(220, 170, 205, 0.15);
+}
+
+nav a {
+    text-decoration: none;
+    color: #a56d9a;
+    font-weight: 600;
+    padding: 9px 15px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #fce0ed;
+    color: #865b91;
+}
+
+
+/* MAIN */
+
+main {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+
+/* INTRODUCTION CARD */
+
+.intro-card {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #fff0f7
+    );
+
+    text-align: center;
+    padding: 40px 30px;
+    border: 2px solid #f9d7e9;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px rgba(220, 170, 205, 0.15);
+}
+
+.flower {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.intro-card h2 {
+    color: #b879a3;
+    margin-bottom: 15px;
+}
+
+.intro-card p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+.cute-note {
+    background: #f3e7ff;
+    color: #9670ac;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 20px;
+    font-style: italic;
+}
+
+
+/* CONTENT CARDS */
+
+.content-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 28px;
+    border: 2px solid #f8dfed;
+    box-shadow: 0 8px 25px rgba(220, 170, 205, 0.13);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-title > span {
+    font-size: 35px;
+}
+
+.section-title h2 {
+    color: #b879a3;
+    font-size: 24px;
+}
+
+.section-title p {
+    color: #b39ab2;
+    font-size: 14px;
+}
+
+
+/* TABLE WRAPPER */
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+
+/* TABLE DESIGN */
+
+.campus-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+}
+
+.campus-table caption {
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #a675a5;
+}
+
+.campus-table th,
+.campus-table td {
+    border: 1px solid #f3d9e9;
+    padding: 15px 12px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.campus-table thead th {
+    background: #e9d9ff;
+    color: #76588e;
+    font-size: 13px;
+}
+
+.campus-table tbody th {
+    background: #fce4f0;
+    color: #a66e98;
+}
+
+.campus-table tbody tr:nth-child(even) {
+    background: #fff2f8;
+}
+
+.campus-table tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+.campus-table tbody tr:hover {
+    background: #f4eaff;
+    transition: 0.3s;
+}
+
+
+/* LUNCH BREAK */
+
+.break-time {
+    background: #fce1ef !important;
+    color: #a56d98;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.table-note {
+    text-align: center;
+    color: #b17da1;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+
+/* CAMPUS PHOTO */
+
+.gallery-section {
+    text-align: center;
+}
+
+.campus-photo {
+    margin: 25px auto;
+}
+
+.campus-photo img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: auto;
+    border-radius: 25px;
+    border: 6px solid #f8ddeb;
+    box-shadow: 0 8px 20px rgba(210, 160, 195, 0.2);
+}
+
+.campus-photo figcaption {
+    color: #a77ca1;
+    margin-top: 15px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* MEMORY MESSAGE */
+
+.memory-message {
+    background: #fff0f7;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+
+.memory-message h3 {
+    color: #b879a3;
+    margin-bottom: 12px;
+}
+
+.memory-message p {
+    margin-bottom: 10px;
+}
+
+.heart {
+    color: #d77ba9;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #ffcce2,
+        #e7d5ff
+    );
+
+    color: #865b91;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 35px 35px 0 0;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    .content-card,
+    .intro-card {
+        padding: 20px 15px;
+    }
+
+    .section-title h2 {
+        font-size: 19px;
+    }
+
+    .section-title > span {
+        font-size: 28px;
+    }
+}
